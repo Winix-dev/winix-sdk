@@ -1,25 +1,27 @@
 # Winix SDK
 
-SDK mobile d’attribution et de transmission d’événements pour les applications partenaires de Winix.
+Passive mobile attribution and event delivery for Winix partner applications.
 
-## État du projet
+## Project status
 
-Le SDK est en cours de développement. Aucune version stable ni aucun paquet à installer n’est disponible dans ce dépôt pour le moment.
+The SDK is under development. No stable release or installable package is available from this repository yet.
 
-## Fonctionnement
+## How it works
 
-Le SDK est conçu pour fonctionner de manière passive dans l’application partenaire : il n’affiche aucune interface, ne déclenche aucune demande de permission et n’ouvre aucune autre application.
+The SDK is designed to run passively inside a partner application. It does not display a user interface, request permissions, or open other applications.
 
-Il transmet les événements déclarés par l’application et les signaux d’attribution autorisés par sa configuration. Les événements sont conservés localement en cas d’indisponibilité du réseau, puis envoyés lorsque les conditions le permettent. Le serveur Winix décide de leur attribution.
+It delivers events reported by the host application and attribution signals allowed by its configuration. Events are stored locally while the network is unavailable and sent when conditions allow. Attribution decisions are made by the Winix server.
 
-## Plateformes prévues
+## Planned platforms
 
 - Android
 - iOS
-- React Native et Expo avec un build natif
+- React Native and Expo with a native build
 
 ## Distribution
 
-Ce dépôt accueillera la documentation d’intégration, les notes de version et les références des paquets distribués lorsque ceux-ci seront disponibles.
+This repository will provide integration documentation, release notes, and package references when releases become available.
 
-Le code original du SDK est propriétaire. La disponibilité d’un paquet ne constitue pas une autorisation de redistribution de ses sources.
+SDK source development is maintained separately. Only documentation and approved release artifacts belong in this repository; development branches and their history are never merged here.
+
+The original SDK code is proprietary. Package availability does not grant permission to redistribute its source code.
